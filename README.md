@@ -1,8 +1,3 @@
-# MailClientManager v0.9.32
-
-v0.9.32 增加最大邮件优先排序、Foxmail 可读取的只读 `LocalArchive` 归档文件夹，以及清理中断后的原任务复核与恢复。正式发布后，安装包和校验值应以 GitHub Release 的附件为准。当前本地构建记录确认安装包构建、资源一致性和隔离启动检查通过，真实覆盖安装、真实 Foxmail 界面、第二台 WireGuard 设备和真实删除恢复仍需单独验收。
-
----
 
 # 邮件客户端管理工具（MailClientManager）
 
