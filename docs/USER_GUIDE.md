@@ -4,15 +4,15 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.51](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.51/MailClientManager-Setup-0.9.51.exe)** · [v0.9.51 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.51) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.51/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.52](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.52/MailClientManager-Setup-0.9.52.exe)** · [v0.9.52 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.52) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.52/SHA256SUMS.txt)
 
-邮件列表改用简洁状态栏，展开可查看下载失败、同步时间和显示范围。Foxmail 可选择不限邮件数量，按批补齐历史邮件列表。升级保留已有设置。
+改善 Foxmail 能看到标题、却要先在网页预览才能打开邮件的问题。Exchange 连接恢复后，后台会优先补收已列出的邮件。多封邮件同时打开时，网关会排队下载原件，同一版本的重复请求共用一次下载。
 
 **本版操作**
 
-1. 在「在线邮件 → 服务器邮件」看文件夹状态。点「查看详情」核对正文和失败记录。已启用后台下载的 Exchange 文件夹可点「重试失败下载」，每次最多重试 10 封已到重试时间的邮件。
-2. 只想扩大 Foxmail 列表时，在「账号与设置 → 客户端网关」将「服务器文件夹显示范围」改为「不限数量」，保存后重新打开文件夹。
-3. 同时需要离线阅读时，在「账号与设置 → 邮件下载」点「使用全部历史邮件」，核对文件夹和空间上限，再点「保存设置」。未勾选文件夹时默认下载收件箱和已发送。
+1. 保持邮件客户端管理工具和本地服务运行。可以关闭浏览器，直接在 Foxmail 打开邮件和附件。
+2. 希望收到新邮件后提前下载原件时，在「账号与设置 → 邮件下载」选择「后台下载，支持离线阅读」，核对文件夹和日期范围后保存。已启用的账号无需重设。
+3. 如果大附件尚在下载，Foxmail 可能先超时。启用本地保存后，等下载完成，在 Foxmail 重新打开即可。无需逐封到网页预览。
 
 <!-- latest-release:end -->
 

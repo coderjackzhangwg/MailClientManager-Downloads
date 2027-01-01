@@ -4,9 +4,9 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.51](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.51/MailClientManager-Setup-0.9.51.exe)** · [v0.9.51 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.51) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.51/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.52](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.52/MailClientManager-Setup-0.9.52.exe)** · [v0.9.52 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.52) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.52/SHA256SUMS.txt)
 
-邮件列表改用简洁状态栏，展开可查看下载失败、同步时间和显示范围。Foxmail 可选择不限邮件数量，按批补齐历史邮件列表。升级保留已有设置。
+改善 Foxmail 能看到标题、却要先在网页预览才能打开邮件的问题。Exchange 连接恢复后，后台会优先补收已列出的邮件。多封邮件同时打开时，网关会排队下载原件，同一版本的重复请求共用一次下载。
 
 <!-- latest-release:end -->
 
