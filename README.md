@@ -4,9 +4,9 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.53](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.53/MailClientManager-Setup-0.9.53.exe)** · [v0.9.53 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.53) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.53/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.54](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.54/MailClientManager-Setup-0.9.54.exe)** · [v0.9.54 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.54) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.54/SHA256SUMS.txt)
 
-从本版开始，下次更新可点「下载并安装」。下载校验完成后，程序会等发信等任务结束，自动退出并打开 Windows 安装向导。也可选「仅下载」，稍后再安装。从 0.9.52 或更早版本升级到本版仍需手动退出一次。
+写信时可按邮箱选择签名、设置正文格式并拖入附件。草稿会在本机自动保存，重新打开后保留签名和新添加的附件。收件箱、已下载邮件、清理归档和本地永久库都能回复、全部回复或转发。
 
 <!-- latest-release:end -->
 

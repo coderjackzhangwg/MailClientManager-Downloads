@@ -4,16 +4,16 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.53](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.53/MailClientManager-Setup-0.9.53.exe)** · [v0.9.53 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.53) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.53/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.54](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.54/MailClientManager-Setup-0.9.54.exe)** · [v0.9.54 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.54) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.54/SHA256SUMS.txt)
 
-从本版开始，下次更新可点「下载并安装」。下载校验完成后，程序会等发信等任务结束，自动退出并打开 Windows 安装向导。也可选「仅下载」，稍后再安装。从 0.9.52 或更早版本升级到本版仍需手动退出一次。
+写信时可按邮箱选择签名、设置正文格式并拖入附件。草稿会在本机自动保存，重新打开后保留签名和新添加的附件。收件箱、已下载邮件、清理归档和本地永久库都能回复、全部回复或转发。
 
 **本版操作**
 
-1. 先保存草稿并备份重要邮件。进入「更多 → 软件更新」，点「检查更新」。
-2. 有支持安装的新版本时，点「下载并安装」并确认。页面会显示进度，关闭浏览器也能继续。下载或等待期间可点「取消更新」。
-3. 下载和校验通过后，程序会等发信等操作完成，停止后台下载和本地网关，自动退出。按 Windows 提示完成安装，在最后一步选择启动程序。
-4. 想晚些再装，可点「仅下载」。下载完成后，在本次运行中回到同一页面点「退出并安装」，无需重复下载。
+1. 在「更多 → 账号与设置」确认当前邮箱已勾选「允许发送邮件」并保存，发信还需服务器授权。
+2. 在「收件箱 → 写邮件 → 管理签名」填写签名名称和内容，分别选择新邮件、回复和转发的默认签名，点「保存并应用」。
+3. 读信时点「全部回复」，检查收件人和抄送，按需取消「附上原邮件正文」。可拖入附件，按 Ctrl+S 保存草稿。
+4. 点「发送」或按 Ctrl+Enter，核对发件人、收件人、抄送、密送和附件后再确认。部分接受或结果未确认时，先核对「运行日志」和服务器已发送副本。
 
 <!-- latest-release:end -->
 
