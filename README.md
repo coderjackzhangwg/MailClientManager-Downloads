@@ -4,9 +4,9 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.52](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.52/MailClientManager-Setup-0.9.52.exe)** · [v0.9.52 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.52) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.52/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.53](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.53/MailClientManager-Setup-0.9.53.exe)** · [v0.9.53 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.53) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.53/SHA256SUMS.txt)
 
-改善 Foxmail 能看到标题、却要先在网页预览才能打开邮件的问题。Exchange 连接恢复后，后台会优先补收已列出的邮件。多封邮件同时打开时，网关会排队下载原件，同一版本的重复请求共用一次下载。
+从本版开始，下次更新可点「下载并安装」。下载校验完成后，程序会等发信等任务结束，自动退出并打开 Windows 安装向导。也可选「仅下载」，稍后再安装。从 0.9.52 或更早版本升级到本版仍需手动退出一次。
 
 <!-- latest-release:end -->
 

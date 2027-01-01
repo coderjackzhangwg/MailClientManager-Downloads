@@ -4,15 +4,16 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.52](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.52/MailClientManager-Setup-0.9.52.exe)** · [v0.9.52 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.52) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.52/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.53](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.53/MailClientManager-Setup-0.9.53.exe)** · [v0.9.53 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.53) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.53/SHA256SUMS.txt)
 
-改善 Foxmail 能看到标题、却要先在网页预览才能打开邮件的问题。Exchange 连接恢复后，后台会优先补收已列出的邮件。多封邮件同时打开时，网关会排队下载原件，同一版本的重复请求共用一次下载。
+从本版开始，下次更新可点「下载并安装」。下载校验完成后，程序会等发信等任务结束，自动退出并打开 Windows 安装向导。也可选「仅下载」，稍后再安装。从 0.9.52 或更早版本升级到本版仍需手动退出一次。
 
 **本版操作**
 
-1. 保持邮件客户端管理工具和本地服务运行。可以关闭浏览器，直接在 Foxmail 打开邮件和附件。
-2. 希望收到新邮件后提前下载原件时，在「账号与设置 → 邮件下载」选择「后台下载，支持离线阅读」，核对文件夹和日期范围后保存。已启用的账号无需重设。
-3. 如果大附件尚在下载，Foxmail 可能先超时。启用本地保存后，等下载完成，在 Foxmail 重新打开即可。无需逐封到网页预览。
+1. 先保存草稿并备份重要邮件。进入「更多 → 软件更新」，点「检查更新」。
+2. 有支持安装的新版本时，点「下载并安装」并确认。页面会显示进度，关闭浏览器也能继续。下载或等待期间可点「取消更新」。
+3. 下载和校验通过后，程序会等发信等操作完成，停止后台下载和本地网关，自动退出。按 Windows 提示完成安装，在最后一步选择启动程序。
+4. 想晚些再装，可点「仅下载」。下载完成后，在本次运行中回到同一页面点「退出并安装」，无需重复下载。
 
 <!-- latest-release:end -->
 
