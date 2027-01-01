@@ -4,7 +4,9 @@
 
 <!-- latest-release:start -->
 
-**[下载最新 Windows 安装包和查看升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/latest)**
+**[下载 Windows 安装包 v0.9.49](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.49/MailClientManager-Setup-0.9.49.exe)** · [v0.9.49 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.49) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.49/SHA256SUMS.txt)
+
+本版修复 Foxmail 能看到邮件标题、打开带附件的邮件却长时间等待后失败的问题。适用于通过本地网关读取 Exchange 邮箱的用户。
 
 <!-- latest-release:end -->
 
