@@ -4,7 +4,15 @@
 
 <!-- latest-release:start -->
 
-**[下载最新 Windows 安装包并查看升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/latest)**
+**[下载 Windows 安装包 v0.9.50](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.50/MailClientManager-Setup-0.9.50.exe)** · [v0.9.50 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.50) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.50/SHA256SUMS.txt)
+
+本版修复 Exchange 连接被拒绝后反复请求、任务记录显示整段英文网页的问题。服务端仍然拒绝访问时，升级无法直接恢复连接。
+
+**Windows 覆盖升级**
+
+1. 等待发送、归档和清理任务结束，从控制中心正常退出。保留原数据库、缓存和归档目录。
+2. 下载 `MailClientManager-Setup-0.9.50.exe` 和 `SHA256SUMS.txt`。用 PowerShell 命令 `Get-FileHash -Algorithm SHA256 .\MailClientManager-Setup-0.9.50.exe` 核对安装包。
+3. 覆盖安装后确认版本和自动清理设置，打开首页检查连接。无需重建 Foxmail 账号。
 
 <!-- latest-release:end -->
 
