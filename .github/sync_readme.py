@@ -1,4 +1,4 @@
-"""Refresh only the download block using the public GitHub release and README."""
+"""Update the public README and Windows guide together from the latest stable release."""
 import argparse
 import base64
 import hashlib
@@ -9,9 +9,29 @@ import subprocess
 REPO = 'coderjackzhangwg/MailClientManager-Downloads'
 START = '<!-- latest-release:start -->'
 END = '<!-- latest-release:end -->'
+GUIDE = 'docs/USER_GUIDE.md'
 
 
-def release_block(release):
+def guide_steps(body):
+    """Publish the short how-to, or the existing numbered upgrade instructions."""
+    for heading in ('本版操作', 'Windows 覆盖升级'):
+        section = re.search(rf'(?m)^## {heading}[ \t]*\n', body)
+        if not section:
+            continue
+        steps = []
+        for line in body[section.end():].strip().splitlines():
+            step = re.fullmatch(r'\d+\.\s+(.{1,400})', line.strip())
+            if not step:
+                break
+            # Preserve inline filenames and commands, but do not embed links or HTML.
+            text = re.sub(r'([\[\]<>])', r'\\\1', step[1])
+            steps.append(f'{len(steps) + 1}. {text}')
+        if steps:
+            return f'\n\n**{heading}**\n\n' + '\n'.join(steps)
+    return ''
+
+
+def release_block(release, *, guide=False):
     tag = release['tag_name']
     if release['draft'] or release['prerelease'] or not re.fullmatch(r'v[0-9]+\.[0-9]+\.[0-9]+', tag):
         raise ValueError('Expected a published stable release with a numeric version.')
@@ -35,52 +55,86 @@ def release_block(release):
     # Only the introductory paragraph belongs on the front page.
     body = (release.get('body') or '').replace('\r\n', '\n').strip()
     intro = re.sub(r'^# [^\n]*\n+', '', body).split('\n\n', 1)[0].strip()
-    if not intro or intro.startswith(('#', '-', '`', '下载文件')) or len(intro) > 240:
-        return links
-    intro = re.sub(r'([\\`*_\[\]<>!|~])', r'\\\1', ' '.join(intro.splitlines()))
-    return f'{links}\n\n{intro}'
+    if intro and not intro.startswith(('#', '-', '`', '下载文件')) and len(intro) <= 240:
+        intro = re.sub(r'([\\`*_\[\]<>!|~])', r'\\\1', ' '.join(intro.splitlines()))
+        links += f'\n\n{intro}'
+    return links + (guide_steps(body) if guide else '')
 
 
-def render(readme, release):
+def render(readme, release, *, guide=False):
     if readme.count(START) != 1 or readme.count(END) != 1 or readme.index(START) > readme.index(END):
-        raise ValueError('Expected exactly one latest-release block in README.md.')
+        raise ValueError(f'Expected exactly one latest-release block in {GUIDE if guide else "README.md"}.')
     before, _, rest = readme.partition(START)
     after = rest.partition(END)[2]
     newline = '\r\n' if '\r\n' in readme else '\n'
-    block = release_block(release).replace('\n', newline)
+    block = release_block(release, guide=guide).replace('\n', newline)
     return f'{before}{START}{newline * 2}{block}{newline * 2}{END}{after}'
 
 
-def api(path, payload=None):
-    args = ['gh', 'api', f'repos/{REPO}/{path}']
-    if payload is not None:
-        args += ['--method', 'PUT', '--input', '-']
-    return json.loads(subprocess.check_output(args, input=json.dumps(payload).encode() if payload else None))
+def graphql(query, **variables):
+    payload = json.dumps({'query': query, 'variables': variables}).encode()
+    result = json.loads(subprocess.check_output(['gh', 'api', 'graphql', '--input', '-'], input=payload))
+    if result.get('errors'):
+        raise RuntimeError(result['errors'])
+    return result['data']
+
+
+def snapshot():
+    # Both files must be from the same revision, even during a concurrent edit.
+    owner, name = REPO.split('/')
+    data = graphql("""
+        query($owner: String!, $name: String!) {
+          repository(owner: $owner, name: $name) {
+            ref(qualifiedName: "refs/heads/main") {
+              target { ... on Commit {
+                oid
+                readme: file(path: "README.md") { object { ... on Blob { text isTruncated } } }
+                guide: file(path: "docs/USER_GUIDE.md") { object { ... on Blob { text isTruncated } } }
+              } }
+            }
+          }
+        }""", owner=owner, name=name)
+    head = data['repository']['ref']['target']
+    documents = {}
+    for key, path in [('readme', 'README.md'), ('guide', GUIDE)]:
+        blob = (head[key] or {}).get('object') or {}
+        if not blob.get('text') or blob['isTruncated']:
+            raise ValueError(f'Missing or incomplete {path}.')
+        documents[path] = blob['text']
+    return head['oid'], documents
+
+
+def latest_release():
+    return json.loads(subprocess.check_output(['gh', 'api', f'repos/{REPO}/releases/latest']))
 
 
 def sync(check=False):
-    # Read the file first. A competing edit or release will invalidate this blob SHA.
-    file = api('contents/README.md?ref=main')
-    current = base64.b64decode(file['content']).decode('utf-8')
-    latest = api('releases/latest')
+    head, current = snapshot()
+    latest = latest_release()
     tag = latest['tag_name']
-    updated = render(current, latest)
+    updated = {path: render(text, latest, guide=path == GUIDE) for path, text in current.items()}
     if current == updated:
-        print(f'Downloads README is current ({tag}).')
+        print(f'README and Windows guide are current ({tag}).')
         return
+    changes = [{'path': path, 'contents': base64.b64encode(text.encode()).decode('ascii')}
+               for path, text in updated.items() if current[path] != text]
     if check:
-        raise SystemExit(f'Downloads README does not match {tag}.')
+        raise SystemExit(f'Out of date for {tag}: ' + ', '.join(c['path'] for c in changes))
     try:
-        api('contents/README.md', {
-            'message': f'Docs: update Windows download and release notes for {tag}',
-            'branch': 'main', 'sha': file['sha'],
-            'content': base64.b64encode(updated.encode('utf-8')).decode('ascii'),
+        graphql("""
+            mutation($input: CreateCommitOnBranchInput!) {
+              createCommitOnBranch(input: $input) { commit { oid } }
+            }""", input={
+            'branch': {'repositoryNameWithOwner': REPO, 'branchName': 'main'},
+            'expectedHeadOid': head,
+            'message': {'headline': f'Docs: sync Windows download and user guide for {tag}'},
+            'fileChanges': {'additions': changes},
         })
-    except subprocess.CalledProcessError:
-        # Another publisher may already have written the same block.
-        if base64.b64decode(api('contents/README.md?ref=main')['content']) != updated.encode('utf-8'):
+    except (subprocess.CalledProcessError, RuntimeError):
+        # A local publisher and the release workflow can race. Never overwrite an unrelated edit.
+        if snapshot()[1] != updated:
             raise
-    print(f'Updated downloads README for {tag}.')
+    print(f'Synced README and Windows guide for {tag}.')
 
 
 if __name__ == '__main__':

@@ -1,4 +1,4 @@
-name: Sync download README
+name: Sync download README and user guide
 
 on:
   release:
@@ -21,7 +21,7 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - name: Sync the latest stable Windows download
+      - name: Sync the README and Windows user guide together
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 .github/sync_readme.py
