@@ -4,9 +4,9 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.50](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.50/MailClientManager-Setup-0.9.50.exe)** · [v0.9.50 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.50) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.50/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.51](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.51/MailClientManager-Setup-0.9.51.exe)** · [v0.9.51 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.51) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.51/SHA256SUMS.txt)
 
-本版修复 Exchange 连接被拒绝后反复请求、任务记录显示整段英文网页的问题。服务端仍然拒绝访问时，升级无法直接恢复连接。
+邮件列表改用简洁状态栏，展开可查看下载失败、同步时间和显示范围。Foxmail 可选择不限邮件数量，按批补齐历史邮件列表。升级保留已有设置。
 
 <!-- latest-release:end -->
 

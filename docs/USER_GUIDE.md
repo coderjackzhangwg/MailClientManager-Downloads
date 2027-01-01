@@ -4,15 +4,15 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.50](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.50/MailClientManager-Setup-0.9.50.exe)** · [v0.9.50 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.50) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.50/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.51](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.51/MailClientManager-Setup-0.9.51.exe)** · [v0.9.51 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.51) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.51/SHA256SUMS.txt)
 
-本版修复 Exchange 连接被拒绝后反复请求、任务记录显示整段英文网页的问题。服务端仍然拒绝访问时，升级无法直接恢复连接。
+邮件列表改用简洁状态栏，展开可查看下载失败、同步时间和显示范围。Foxmail 可选择不限邮件数量，按批补齐历史邮件列表。升级保留已有设置。
 
-**Windows 覆盖升级**
+**本版操作**
 
-1. 等待发送、归档和清理任务结束，从控制中心正常退出。保留原数据库、缓存和归档目录。
-2. 下载 `MailClientManager-Setup-0.9.50.exe` 和 `SHA256SUMS.txt`。用 PowerShell 命令 `Get-FileHash -Algorithm SHA256 .\MailClientManager-Setup-0.9.50.exe` 核对安装包。
-3. 覆盖安装后确认版本和自动清理设置，打开首页检查连接。无需重建 Foxmail 账号。
+1. 在「在线邮件 → 服务器邮件」看文件夹状态。点「查看详情」核对正文和失败记录。已启用后台下载的 Exchange 文件夹可点「重试失败下载」，每次最多重试 10 封已到重试时间的邮件。
+2. 只想扩大 Foxmail 列表时，在「账号与设置 → 客户端网关」将「服务器文件夹显示范围」改为「不限数量」，保存后重新打开文件夹。
+3. 同时需要离线阅读时，在「账号与设置 → 邮件下载」点「使用全部历史邮件」，核对文件夹和空间上限，再点「保存设置」。未勾选文件夹时默认下载收件箱和已发送。
 
 <!-- latest-release:end -->
 
