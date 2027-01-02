@@ -4,9 +4,9 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.54](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.54/MailClientManager-Setup-0.9.54.exe)** · [v0.9.54 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.54) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.54/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.56](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.56/MailClientManager-Setup-0.9.56.exe)** · [v0.9.56 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.56) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.56/SHA256SUMS.txt)
 
-写信时可按邮箱选择签名、设置正文格式并拖入附件。草稿会在本机自动保存，重新打开后保留签名和新添加的附件。收件箱、已下载邮件、清理归档和本地永久库都能回复、全部回复或转发。
+清理结果中的长主题和错误说明会自动换行，长邮件 ID 可按需展开。Exchange 删除前核对大附件时，遇到原件响应不完整会重新连接并核对一次。清单会标出哪些邮件尚未提交删除。
 
 <!-- latest-release:end -->
 

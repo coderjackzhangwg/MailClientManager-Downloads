@@ -4,16 +4,16 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.54](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.54/MailClientManager-Setup-0.9.54.exe)** · [v0.9.54 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.54) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.54/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.56](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.56/MailClientManager-Setup-0.9.56.exe)** · [v0.9.56 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.56) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.56/SHA256SUMS.txt)
 
-写信时可按邮箱选择签名、设置正文格式并拖入附件。草稿会在本机自动保存，重新打开后保留签名和新添加的附件。收件箱、已下载邮件、清理归档和本地永久库都能回复、全部回复或转发。
+清理结果中的长主题和错误说明会自动换行，长邮件 ID 可按需展开。Exchange 删除前核对大附件时，遇到原件响应不完整会重新连接并核对一次。清单会标出哪些邮件尚未提交删除。
 
 **本版操作**
 
-1. 在「更多 → 账号与设置」确认当前邮箱已勾选「允许发送邮件」并保存，发信还需服务器授权。
-2. 在「收件箱 → 写邮件 → 管理签名」填写签名名称和内容，分别选择新邮件、回复和转发的默认签名，点「保存并应用」。
-3. 读信时点「全部回复」，检查收件人和抄送，按需取消「附上原邮件正文」。可拖入附件，按 Ctrl+S 保存草稿。
-4. 点「发送」或按 Ctrl+Enter，核对发件人、收件人、抄送、密送和附件后再确认。部分接受或结果未确认时，先核对「运行日志」和服务器已发送副本。
+1. 打开「空间与自动归档」，在「本次任务进度」查看已备份、已确认处理、待核对和未处理的封数。
+2. 展开「处理失败」，在清单内滚动查看主题和原因。需要比对长标识时，点「查看邮件 ID」。
+3. 对于明确未提交删除的邮件，确认网络恢复、本地原件可用后，点「检查邮箱邮件」，重新核对需要处理的范围。不要重复处理已经确认的邮件。
+4. 如有「待核对邮件」，先在服务器核实，再按实际情况登记结果。请勿在结果未明时再次提交。
 
 <!-- latest-release:end -->
 
