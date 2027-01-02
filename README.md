@@ -4,9 +4,9 @@
 
 <!-- latest-release:start -->
 
-**[下载 Windows 安装包 v0.9.56](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.56/MailClientManager-Setup-0.9.56.exe)** · [v0.9.56 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.56) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.56/SHA256SUMS.txt)
+**[下载 Windows 安装包 v0.9.57](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.57/MailClientManager-Setup-0.9.57.exe)** · [v0.9.57 更新与升级说明](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/tag/v0.9.57) · [SHA256SUMS.txt](https://github.com/coderjackzhangwg/MailClientManager-Downloads/releases/download/v0.9.57/SHA256SUMS.txt)
 
-清理结果中的长主题和错误说明会自动换行，长邮件 ID 可按需展开。Exchange 删除前核对大附件时，遇到原件响应不完整会重新连接并核对一次。清单会标出哪些邮件尚未提交删除。
+改进 Exchange 发信和清理异常的回执处理。程序允许向服务器提交后，如果连接中断，会直接报告异常，减少等待。结果不明时仍需核对，不会自动重发或重新删除。保留 0.9.56 的草稿、附件、发送记录和清理界面改进。
 
 <!-- latest-release:end -->
 
